@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-28T17:14:49.097882",
-  "updatedLabel": "28/11/2026 a 17:14",
+  "updatedAt": "2026-11-29T17:16:22.703525",
+  "updatedLabel": "29/11/2026 a 17:16",
   "season": 2026,
   "week": 5,
   "weeksAvailable": [
@@ -29,146 +29,6 @@
     "3": [],
     "4": [],
     "5": [
-      {
-        "id": "2026_05_GB_LAR",
-        "week": 5,
-        "home": "Los Angeles Rams",
-        "away": "Green Bay Packers",
-        "homeScore": 26,
-        "awayScore": 13,
-        "status": "final",
-        "kickoff": "2026-11-26T01:00Z",
-        "abs": {
-          "home": {
-            "qb": false,
-            "off": 0,
-            "deff": 0
-          },
-          "away": {
-            "qb": false,
-            "off": 0,
-            "deff": 0
-          }
-        },
-        "pred": {
-          "pHome": 0.5928,
-          "pAway": 0.4072,
-          "expHome": 25,
-          "expAway": 21
-        }
-      },
-      {
-        "id": "2026_05_CHI_DET",
-        "week": 5,
-        "home": "Detroit Lions",
-        "away": "Chicago Bears",
-        "homeScore": 35,
-        "awayScore": 39,
-        "status": "final",
-        "kickoff": "2026-11-26T18:00Z",
-        "abs": {
-          "home": {
-            "qb": false,
-            "off": 0,
-            "deff": 0
-          },
-          "away": {
-            "qb": false,
-            "off": 0,
-            "deff": 0
-          }
-        },
-        "pred": {
-          "pHome": 0.5566,
-          "pAway": 0.4434,
-          "expHome": 24,
-          "expAway": 22
-        }
-      },
-      {
-        "id": "2026_05_PHI_DAL",
-        "week": 5,
-        "home": "Dallas Cowboys",
-        "away": "Philadelphia Eagles",
-        "homeScore": 38,
-        "awayScore": 39,
-        "status": "final",
-        "kickoff": "2026-11-26T21:30Z",
-        "abs": {
-          "home": {
-            "qb": false,
-            "off": 0,
-            "deff": 0
-          },
-          "away": {
-            "qb": false,
-            "off": 0,
-            "deff": 0
-          }
-        },
-        "pred": {
-          "pHome": 0.7678,
-          "pAway": 0.2322,
-          "expHome": 29,
-          "expAway": 17
-        }
-      },
-      {
-        "id": "2026_05_KC_BUF",
-        "week": 5,
-        "home": "Buffalo Bills",
-        "away": "Kansas City Chiefs",
-        "homeScore": 13,
-        "awayScore": 10,
-        "status": "final",
-        "kickoff": "2026-11-27T01:20Z",
-        "abs": {
-          "home": {
-            "qb": false,
-            "off": 0,
-            "deff": 0
-          },
-          "away": {
-            "qb": false,
-            "off": 0,
-            "deff": 0
-          }
-        },
-        "pred": {
-          "pHome": 0.6182,
-          "pAway": 0.3818,
-          "expHome": 25,
-          "expAway": 21
-        }
-      },
-      {
-        "id": "2026_05_DEN_PIT",
-        "week": 5,
-        "home": "Pittsburgh Steelers",
-        "away": "Denver Broncos",
-        "homeScore": 27,
-        "awayScore": 5,
-        "status": "final",
-        "kickoff": "2026-11-27T20:00Z",
-        "abs": {
-          "home": {
-            "qb": false,
-            "off": 0,
-            "deff": 0
-          },
-          "away": {
-            "qb": false,
-            "off": 0,
-            "deff": 0
-          }
-        },
-        "pred": {
-          "pHome": 0.6352,
-          "pAway": 0.3648,
-          "expHome": 26,
-          "expAway": 20
-        }
-      },
       {
         "id": "2026_05_NO_CIN",
         "week": 5,
@@ -445,6 +305,146 @@
         "pred": {
           "pHome": 0.6556,
           "pAway": 0.3444,
+          "expHome": 26,
+          "expAway": 20
+        }
+      },
+      {
+        "id": "2026_05_GB_LAR",
+        "week": 5,
+        "home": "Los Angeles Rams",
+        "away": "Green Bay Packers",
+        "homeScore": 26,
+        "awayScore": 13,
+        "status": "final",
+        "kickoff": "2026-11-26T01:00Z",
+        "abs": {
+          "home": {
+            "qb": false,
+            "off": 0,
+            "deff": 0
+          },
+          "away": {
+            "qb": false,
+            "off": 0,
+            "deff": 0
+          }
+        },
+        "pred": {
+          "pHome": 0.5928,
+          "pAway": 0.4072,
+          "expHome": 25,
+          "expAway": 21
+        }
+      },
+      {
+        "id": "2026_05_CHI_DET",
+        "week": 5,
+        "home": "Detroit Lions",
+        "away": "Chicago Bears",
+        "homeScore": 35,
+        "awayScore": 39,
+        "status": "final",
+        "kickoff": "2026-11-26T18:00Z",
+        "abs": {
+          "home": {
+            "qb": false,
+            "off": 0,
+            "deff": 0
+          },
+          "away": {
+            "qb": false,
+            "off": 0,
+            "deff": 0
+          }
+        },
+        "pred": {
+          "pHome": 0.5566,
+          "pAway": 0.4434,
+          "expHome": 24,
+          "expAway": 22
+        }
+      },
+      {
+        "id": "2026_05_PHI_DAL",
+        "week": 5,
+        "home": "Dallas Cowboys",
+        "away": "Philadelphia Eagles",
+        "homeScore": 38,
+        "awayScore": 39,
+        "status": "final",
+        "kickoff": "2026-11-26T21:30Z",
+        "abs": {
+          "home": {
+            "qb": false,
+            "off": 0,
+            "deff": 0
+          },
+          "away": {
+            "qb": false,
+            "off": 0,
+            "deff": 0
+          }
+        },
+        "pred": {
+          "pHome": 0.7678,
+          "pAway": 0.2322,
+          "expHome": 29,
+          "expAway": 17
+        }
+      },
+      {
+        "id": "2026_05_KC_BUF",
+        "week": 5,
+        "home": "Buffalo Bills",
+        "away": "Kansas City Chiefs",
+        "homeScore": 13,
+        "awayScore": 10,
+        "status": "final",
+        "kickoff": "2026-11-27T01:20Z",
+        "abs": {
+          "home": {
+            "qb": false,
+            "off": 0,
+            "deff": 0
+          },
+          "away": {
+            "qb": false,
+            "off": 0,
+            "deff": 0
+          }
+        },
+        "pred": {
+          "pHome": 0.6182,
+          "pAway": 0.3818,
+          "expHome": 25,
+          "expAway": 21
+        }
+      },
+      {
+        "id": "2026_05_DEN_PIT",
+        "week": 5,
+        "home": "Pittsburgh Steelers",
+        "away": "Denver Broncos",
+        "homeScore": 27,
+        "awayScore": 5,
+        "status": "final",
+        "kickoff": "2026-11-27T20:00Z",
+        "abs": {
+          "home": {
+            "qb": false,
+            "off": 0,
+            "deff": 0
+          },
+          "away": {
+            "qb": false,
+            "off": 0,
+            "deff": 0
+          }
+        },
+        "pred": {
+          "pHome": 0.6352,
+          "pAway": 0.3648,
           "expHome": 26,
           "expAway": 20
         }
@@ -883,146 +883,6 @@
   "safe": 0.6,
   "games": [
     {
-      "id": "2026_05_GB_LAR",
-      "week": 5,
-      "home": "Los Angeles Rams",
-      "away": "Green Bay Packers",
-      "homeScore": 26,
-      "awayScore": 13,
-      "status": "final",
-      "kickoff": "2026-11-26T01:00Z",
-      "abs": {
-        "home": {
-          "qb": false,
-          "off": 0,
-          "deff": 0
-        },
-        "away": {
-          "qb": false,
-          "off": 0,
-          "deff": 0
-        }
-      },
-      "pred": {
-        "pHome": 0.5928,
-        "pAway": 0.4072,
-        "expHome": 25,
-        "expAway": 21
-      }
-    },
-    {
-      "id": "2026_05_CHI_DET",
-      "week": 5,
-      "home": "Detroit Lions",
-      "away": "Chicago Bears",
-      "homeScore": 35,
-      "awayScore": 39,
-      "status": "final",
-      "kickoff": "2026-11-26T18:00Z",
-      "abs": {
-        "home": {
-          "qb": false,
-          "off": 0,
-          "deff": 0
-        },
-        "away": {
-          "qb": false,
-          "off": 0,
-          "deff": 0
-        }
-      },
-      "pred": {
-        "pHome": 0.5566,
-        "pAway": 0.4434,
-        "expHome": 24,
-        "expAway": 22
-      }
-    },
-    {
-      "id": "2026_05_PHI_DAL",
-      "week": 5,
-      "home": "Dallas Cowboys",
-      "away": "Philadelphia Eagles",
-      "homeScore": 38,
-      "awayScore": 39,
-      "status": "final",
-      "kickoff": "2026-11-26T21:30Z",
-      "abs": {
-        "home": {
-          "qb": false,
-          "off": 0,
-          "deff": 0
-        },
-        "away": {
-          "qb": false,
-          "off": 0,
-          "deff": 0
-        }
-      },
-      "pred": {
-        "pHome": 0.7678,
-        "pAway": 0.2322,
-        "expHome": 29,
-        "expAway": 17
-      }
-    },
-    {
-      "id": "2026_05_KC_BUF",
-      "week": 5,
-      "home": "Buffalo Bills",
-      "away": "Kansas City Chiefs",
-      "homeScore": 13,
-      "awayScore": 10,
-      "status": "final",
-      "kickoff": "2026-11-27T01:20Z",
-      "abs": {
-        "home": {
-          "qb": false,
-          "off": 0,
-          "deff": 0
-        },
-        "away": {
-          "qb": false,
-          "off": 0,
-          "deff": 0
-        }
-      },
-      "pred": {
-        "pHome": 0.6182,
-        "pAway": 0.3818,
-        "expHome": 25,
-        "expAway": 21
-      }
-    },
-    {
-      "id": "2026_05_DEN_PIT",
-      "week": 5,
-      "home": "Pittsburgh Steelers",
-      "away": "Denver Broncos",
-      "homeScore": 27,
-      "awayScore": 5,
-      "status": "final",
-      "kickoff": "2026-11-27T20:00Z",
-      "abs": {
-        "home": {
-          "qb": false,
-          "off": 0,
-          "deff": 0
-        },
-        "away": {
-          "qb": false,
-          "off": 0,
-          "deff": 0
-        }
-      },
-      "pred": {
-        "pHome": 0.6352,
-        "pAway": 0.3648,
-        "expHome": 26,
-        "expAway": 20
-      }
-    },
-    {
       "id": "2026_05_NO_CIN",
       "week": 5,
       "home": "Cincinnati Bengals",
@@ -1298,6 +1158,146 @@
       "pred": {
         "pHome": 0.6556,
         "pAway": 0.3444,
+        "expHome": 26,
+        "expAway": 20
+      }
+    },
+    {
+      "id": "2026_05_GB_LAR",
+      "week": 5,
+      "home": "Los Angeles Rams",
+      "away": "Green Bay Packers",
+      "homeScore": 26,
+      "awayScore": 13,
+      "status": "final",
+      "kickoff": "2026-11-26T01:00Z",
+      "abs": {
+        "home": {
+          "qb": false,
+          "off": 0,
+          "deff": 0
+        },
+        "away": {
+          "qb": false,
+          "off": 0,
+          "deff": 0
+        }
+      },
+      "pred": {
+        "pHome": 0.5928,
+        "pAway": 0.4072,
+        "expHome": 25,
+        "expAway": 21
+      }
+    },
+    {
+      "id": "2026_05_CHI_DET",
+      "week": 5,
+      "home": "Detroit Lions",
+      "away": "Chicago Bears",
+      "homeScore": 35,
+      "awayScore": 39,
+      "status": "final",
+      "kickoff": "2026-11-26T18:00Z",
+      "abs": {
+        "home": {
+          "qb": false,
+          "off": 0,
+          "deff": 0
+        },
+        "away": {
+          "qb": false,
+          "off": 0,
+          "deff": 0
+        }
+      },
+      "pred": {
+        "pHome": 0.5566,
+        "pAway": 0.4434,
+        "expHome": 24,
+        "expAway": 22
+      }
+    },
+    {
+      "id": "2026_05_PHI_DAL",
+      "week": 5,
+      "home": "Dallas Cowboys",
+      "away": "Philadelphia Eagles",
+      "homeScore": 38,
+      "awayScore": 39,
+      "status": "final",
+      "kickoff": "2026-11-26T21:30Z",
+      "abs": {
+        "home": {
+          "qb": false,
+          "off": 0,
+          "deff": 0
+        },
+        "away": {
+          "qb": false,
+          "off": 0,
+          "deff": 0
+        }
+      },
+      "pred": {
+        "pHome": 0.7678,
+        "pAway": 0.2322,
+        "expHome": 29,
+        "expAway": 17
+      }
+    },
+    {
+      "id": "2026_05_KC_BUF",
+      "week": 5,
+      "home": "Buffalo Bills",
+      "away": "Kansas City Chiefs",
+      "homeScore": 13,
+      "awayScore": 10,
+      "status": "final",
+      "kickoff": "2026-11-27T01:20Z",
+      "abs": {
+        "home": {
+          "qb": false,
+          "off": 0,
+          "deff": 0
+        },
+        "away": {
+          "qb": false,
+          "off": 0,
+          "deff": 0
+        }
+      },
+      "pred": {
+        "pHome": 0.6182,
+        "pAway": 0.3818,
+        "expHome": 25,
+        "expAway": 21
+      }
+    },
+    {
+      "id": "2026_05_DEN_PIT",
+      "week": 5,
+      "home": "Pittsburgh Steelers",
+      "away": "Denver Broncos",
+      "homeScore": 27,
+      "awayScore": 5,
+      "status": "final",
+      "kickoff": "2026-11-27T20:00Z",
+      "abs": {
+        "home": {
+          "qb": false,
+          "off": 0,
+          "deff": 0
+        },
+        "away": {
+          "qb": false,
+          "off": 0,
+          "deff": 0
+        }
+      },
+      "pred": {
+        "pHome": 0.6352,
+        "pAway": 0.3648,
         "expHome": 26,
         "expAway": 20
       }
