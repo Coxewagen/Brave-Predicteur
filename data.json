@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T10:48:15.907253",
-  "updatedLabel": "03/12/2026 a 10:48",
+  "updatedAt": "2026-12-04T17:31:38.467225",
+  "updatedLabel": "04/12/2026 a 17:31",
   "season": 2026,
   "week": 5,
   "weeksAvailable": [
@@ -34,9 +34,9 @@
         "week": 5,
         "home": "Los Angeles Rams",
         "away": "Kansas City Chiefs",
-        "homeScore": 0,
-        "awayScore": 0,
-        "status": "scheduled",
+        "homeScore": 10,
+        "awayScore": 17,
+        "status": "final",
         "kickoff": "2026-12-04T01:15Z",
         "abs": {
           "home": {
@@ -51,8 +51,8 @@
           }
         },
         "pred": {
-          "pHome": 0.3159,
-          "pAway": 0.6841,
+          "pHome": 0.3172,
+          "pAway": 0.6828,
           "expHome": 19,
           "expAway": 27
         }
@@ -644,9 +644,9 @@
       "form": []
     },
     "LA": {
-      "rec": "7-4",
-      "pf": 274,
-      "pa": 200,
+      "rec": "7-5",
+      "pf": 284,
+      "pa": 217,
       "form": []
     },
     "San Francisco 49ers": {
@@ -812,9 +812,9 @@
       "form": []
     },
     "Kansas City Chiefs": {
-      "rec": "8-3",
-      "pf": 281,
-      "pa": 176,
+      "rec": "9-3",
+      "pf": 298,
+      "pa": 186,
       "form": []
     },
     "Denver Broncos": {
@@ -831,9 +831,9 @@
       "week": 5,
       "home": "Los Angeles Rams",
       "away": "Kansas City Chiefs",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
+      "homeScore": 10,
+      "awayScore": 17,
+      "status": "final",
       "kickoff": "2026-12-04T01:15Z",
       "abs": {
         "home": {
@@ -848,8 +848,8 @@
         }
       },
       "pred": {
-        "pHome": 0.3159,
-        "pAway": 0.6841,
+        "pHome": 0.3172,
+        "pAway": 0.6828,
         "expHome": 19,
         "expAway": 27
       }
