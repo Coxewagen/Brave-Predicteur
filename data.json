@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-07T22:15:05.059763",
-  "updatedLabel": "07/12/2026 a 22:15",
+  "updatedAt": "2026-12-08T20:59:37.984376",
+  "updatedLabel": "08/12/2026 a 20:59",
   "season": 2026,
   "week": 5,
   "weeksAvailable": [
@@ -29,34 +29,6 @@
     "3": [],
     "4": [],
     "5": [
-      {
-        "id": "2026_05_DAL_SEA",
-        "week": 5,
-        "home": "Seattle Seahawks",
-        "away": "Dallas Cowboys",
-        "homeScore": 0,
-        "awayScore": 0,
-        "status": "scheduled",
-        "kickoff": "2026-12-08T01:15Z",
-        "abs": {
-          "home": {
-            "qb": false,
-            "off": 0,
-            "deff": 0
-          },
-          "away": {
-            "qb": false,
-            "off": 0,
-            "deff": 0
-          }
-        },
-        "pred": {
-          "pHome": 0.6521,
-          "pAway": 0.3479,
-          "expHome": 26,
-          "expAway": 20
-        }
-      },
       {
         "id": "2026_05_KC_LAR",
         "week": 5,
@@ -420,6 +392,34 @@
           "expHome": 25,
           "expAway": 21
         }
+      },
+      {
+        "id": "2026_05_DAL_SEA",
+        "week": 5,
+        "home": "Seattle Seahawks",
+        "away": "Dallas Cowboys",
+        "homeScore": 36,
+        "awayScore": 10,
+        "status": "final",
+        "kickoff": "2026-12-08T01:15Z",
+        "abs": {
+          "home": {
+            "qb": false,
+            "off": 0,
+            "deff": 0
+          },
+          "away": {
+            "qb": false,
+            "off": 0,
+            "deff": 0
+          }
+        },
+        "pred": {
+          "pHome": 0.7451,
+          "pAway": 0.2549,
+          "expHome": 28,
+          "expAway": 18
+        }
       }
     ],
     "6": [],
@@ -632,9 +632,9 @@
   },
   "fiche": {
     "Seattle Seahawks": {
-      "rec": "6-5",
-      "pf": 240,
-      "pa": 195,
+      "rec": "7-5",
+      "pf": 276,
+      "pa": 205,
       "form": []
     },
     "New England Patriots": {
@@ -806,9 +806,9 @@
       "form": []
     },
     "Dallas Cowboys": {
-      "rec": "5-7",
-      "pf": 375,
-      "pa": 351,
+      "rec": "5-8",
+      "pf": 385,
+      "pa": 387,
       "form": []
     },
     "Kansas City Chiefs": {
@@ -826,34 +826,6 @@
   },
   "safe": 0.6,
   "games": [
-    {
-      "id": "2026_05_DAL_SEA",
-      "week": 5,
-      "home": "Seattle Seahawks",
-      "away": "Dallas Cowboys",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "kickoff": "2026-12-08T01:15Z",
-      "abs": {
-        "home": {
-          "qb": false,
-          "off": 0,
-          "deff": 0
-        },
-        "away": {
-          "qb": false,
-          "off": 0,
-          "deff": 0
-        }
-      },
-      "pred": {
-        "pHome": 0.6521,
-        "pAway": 0.3479,
-        "expHome": 26,
-        "expAway": 20
-      }
-    },
     {
       "id": "2026_05_KC_LAR",
       "week": 5,
@@ -1216,6 +1188,34 @@
         "pAway": 0.3756,
         "expHome": 25,
         "expAway": 21
+      }
+    },
+    {
+      "id": "2026_05_DAL_SEA",
+      "week": 5,
+      "home": "Seattle Seahawks",
+      "away": "Dallas Cowboys",
+      "homeScore": 36,
+      "awayScore": 10,
+      "status": "final",
+      "kickoff": "2026-12-08T01:15Z",
+      "abs": {
+        "home": {
+          "qb": false,
+          "off": 0,
+          "deff": 0
+        },
+        "away": {
+          "qb": false,
+          "off": 0,
+          "deff": 0
+        }
+      },
+      "pred": {
+        "pHome": 0.7451,
+        "pAway": 0.2549,
+        "expHome": 28,
+        "expAway": 18
       }
     }
   ],
