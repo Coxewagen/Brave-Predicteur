@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11T02:08:51.242713",
-  "updatedLabel": "11/12/2026 a 02:08",
+  "updatedAt": "2026-12-12T01:58:32.174825",
+  "updatedLabel": "12/12/2026 a 01:58",
   "season": 2026,
   "week": 5,
   "weeksAvailable": [
@@ -34,9 +34,9 @@
         "week": 5,
         "home": "New England Patriots",
         "away": "Minnesota Vikings",
-        "homeScore": 0,
-        "awayScore": 0,
-        "status": "scheduled",
+        "homeScore": 9,
+        "awayScore": 10,
+        "status": "final",
         "kickoff": "2026-12-11T01:15Z",
         "abs": {
           "home": {
@@ -51,8 +51,8 @@
           }
         },
         "pred": {
-          "pHome": 0.4598,
-          "pAway": 0.5402,
+          "pHome": 0.4527,
+          "pAway": 0.5473,
           "expHome": 22,
           "expAway": 24
         }
@@ -666,9 +666,9 @@
       "form": []
     },
     "New England Patriots": {
-      "rec": "7-5",
-      "pf": 282,
-      "pa": 276,
+      "rec": "7-6",
+      "pf": 291,
+      "pa": 286,
       "form": []
     },
     "LA": {
@@ -804,9 +804,9 @@
       "form": []
     },
     "Minnesota Vikings": {
-      "rec": "9-3",
-      "pf": 244,
-      "pa": 192,
+      "rec": "10-3",
+      "pf": 254,
+      "pa": 201,
       "form": []
     },
     "Green Bay Packers": {
@@ -859,9 +859,9 @@
       "week": 5,
       "home": "New England Patriots",
       "away": "Minnesota Vikings",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
+      "homeScore": 9,
+      "awayScore": 10,
+      "status": "final",
       "kickoff": "2026-12-11T01:15Z",
       "abs": {
         "home": {
@@ -876,8 +876,8 @@
         }
       },
       "pred": {
-        "pHome": 0.4598,
-        "pAway": 0.5402,
+        "pHome": 0.4527,
+        "pAway": 0.5473,
         "expHome": 22,
         "expAway": 24
       }
