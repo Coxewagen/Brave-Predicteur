@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T15:28:08.103095",
-  "updatedLabel": "17/12/2026 a 15:28",
+  "updatedAt": "2026-12-18T15:28:29.094116",
+  "updatedLabel": "18/12/2026 a 15:28",
   "season": 2026,
   "week": 5,
   "weeksAvailable": [
@@ -34,9 +34,9 @@
         "week": 5,
         "home": "Los Angeles Chargers",
         "away": "San Francisco 49ers",
-        "homeScore": 0,
-        "awayScore": 0,
-        "status": "scheduled",
+        "homeScore": 21,
+        "awayScore": 31,
+        "status": "final",
         "kickoff": "2026-12-18T01:15Z",
         "abs": {
           "home": {
@@ -51,8 +51,8 @@
           }
         },
         "pred": {
-          "pHome": 0.1119,
-          "pAway": 0.8881,
+          "pHome": 0.11,
+          "pAway": 0.89,
           "expHome": 13,
           "expAway": 33
         }
@@ -706,9 +706,9 @@
       "form": []
     },
     "San Francisco 49ers": {
-      "rec": "12-1",
-      "pf": 396,
-      "pa": 258,
+      "rec": "13-1",
+      "pf": 427,
+      "pa": 279,
       "form": []
     },
     "Carolina Panthers": {
@@ -808,9 +808,9 @@
       "form": []
     },
     "Los Angeles Chargers": {
-      "rec": "2-11",
-      "pf": 231,
-      "pa": 339,
+      "rec": "2-12",
+      "pf": 252,
+      "pa": 370,
       "form": []
     },
     "Arizona Cardinals": {
@@ -887,9 +887,9 @@
       "week": 5,
       "home": "Los Angeles Chargers",
       "away": "San Francisco 49ers",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
+      "homeScore": 21,
+      "awayScore": 31,
+      "status": "final",
       "kickoff": "2026-12-18T01:15Z",
       "abs": {
         "home": {
@@ -904,8 +904,8 @@
         }
       },
       "pred": {
-        "pHome": 0.1119,
-        "pAway": 0.8881,
+        "pHome": 0.11,
+        "pAway": 0.89,
         "expHome": 13,
         "expAway": 33
       }
