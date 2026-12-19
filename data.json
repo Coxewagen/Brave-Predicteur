@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T15:28:29.094116",
-  "updatedLabel": "18/12/2026 a 15:28",
+  "updatedAt": "2026-12-19T14:47:20.770585",
+  "updatedLabel": "19/12/2026 a 14:47",
   "season": 2026,
   "week": 5,
   "weeksAvailable": [
@@ -29,34 +29,6 @@
     "3": [],
     "4": [],
     "5": [
-      {
-        "id": "2026_05_SF_LAC",
-        "week": 5,
-        "home": "Los Angeles Chargers",
-        "away": "San Francisco 49ers",
-        "homeScore": 21,
-        "awayScore": 31,
-        "status": "final",
-        "kickoff": "2026-12-18T01:15Z",
-        "abs": {
-          "home": {
-            "qb": false,
-            "off": 0,
-            "deff": 0
-          },
-          "away": {
-            "qb": false,
-            "off": 0,
-            "deff": 0
-          }
-        },
-        "pred": {
-          "pHome": 0.11,
-          "pAway": 0.89,
-          "expHome": 13,
-          "expAway": 33
-        }
-      },
       {
         "id": "2026_05_SEA_PHI",
         "week": 5,
@@ -111,6 +83,34 @@
           "pAway": 0.3878,
           "expHome": 25,
           "expAway": 21
+        }
+      },
+      {
+        "id": "2026_05_SF_LAC",
+        "week": 5,
+        "home": "Los Angeles Chargers",
+        "away": "San Francisco 49ers",
+        "homeScore": 21,
+        "awayScore": 31,
+        "status": "final",
+        "kickoff": "2026-12-18T01:15Z",
+        "abs": {
+          "home": {
+            "qb": false,
+            "off": 0,
+            "deff": 0
+          },
+          "away": {
+            "qb": false,
+            "off": 0,
+            "deff": 0
+          }
+        },
+        "pred": {
+          "pHome": 0.11,
+          "pAway": 0.89,
+          "expHome": 13,
+          "expAway": 33
         }
       },
       {
@@ -883,34 +883,6 @@
   "safe": 0.6,
   "games": [
     {
-      "id": "2026_05_SF_LAC",
-      "week": 5,
-      "home": "Los Angeles Chargers",
-      "away": "San Francisco 49ers",
-      "homeScore": 21,
-      "awayScore": 31,
-      "status": "final",
-      "kickoff": "2026-12-18T01:15Z",
-      "abs": {
-        "home": {
-          "qb": false,
-          "off": 0,
-          "deff": 0
-        },
-        "away": {
-          "qb": false,
-          "off": 0,
-          "deff": 0
-        }
-      },
-      "pred": {
-        "pHome": 0.11,
-        "pAway": 0.89,
-        "expHome": 13,
-        "expAway": 33
-      }
-    },
-    {
       "id": "2026_05_SEA_PHI",
       "week": 5,
       "home": "Philadelphia Eagles",
@@ -964,6 +936,34 @@
         "pAway": 0.3878,
         "expHome": 25,
         "expAway": 21
+      }
+    },
+    {
+      "id": "2026_05_SF_LAC",
+      "week": 5,
+      "home": "Los Angeles Chargers",
+      "away": "San Francisco 49ers",
+      "homeScore": 21,
+      "awayScore": 31,
+      "status": "final",
+      "kickoff": "2026-12-18T01:15Z",
+      "abs": {
+        "home": {
+          "qb": false,
+          "off": 0,
+          "deff": 0
+        },
+        "away": {
+          "qb": false,
+          "off": 0,
+          "deff": 0
+        }
+      },
+      "pred": {
+        "pHome": 0.11,
+        "pAway": 0.89,
+        "expHome": 13,
+        "expAway": 33
       }
     },
     {
