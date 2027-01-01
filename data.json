@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T16:51:47.853651",
-  "updatedLabel": "31/12/2026 a 16:51",
+  "updatedAt": "2027-01-01T16:58:44.396975",
+  "updatedLabel": "01/01/2027 a 16:58",
   "season": 2026,
   "week": 5,
   "weeksAvailable": [
@@ -34,9 +34,9 @@
         "week": 5,
         "home": "Cincinnati Bengals",
         "away": "Baltimore Ravens",
-        "homeScore": 0,
-        "awayScore": 0,
-        "status": "scheduled",
+        "homeScore": 37,
+        "awayScore": 30,
+        "status": "final",
         "kickoff": "2027-01-01T01:15Z",
         "abs": {
           "home": {
@@ -51,8 +51,8 @@
           }
         },
         "pred": {
-          "pHome": 0.8078,
-          "pAway": 0.1922,
+          "pHome": 0.817,
+          "pAway": 0.183,
           "expHome": 30,
           "expAway": 16
         }
@@ -724,9 +724,9 @@
       "form": []
     },
     "Cincinnati Bengals": {
-      "rec": "10-5",
-      "pf": 418,
-      "pa": 339,
+      "rec": "11-5",
+      "pf": 455,
+      "pa": 369,
       "form": []
     },
     "Tampa Bay Buccaneers": {
@@ -766,9 +766,9 @@
       "form": []
     },
     "Baltimore Ravens": {
-      "rec": "5-10",
-      "pf": 333,
-      "pa": 386,
+      "rec": "5-11",
+      "pf": 363,
+      "pa": 423,
       "form": []
     },
     "Jacksonville Jaguars": {
@@ -887,9 +887,9 @@
       "week": 5,
       "home": "Cincinnati Bengals",
       "away": "Baltimore Ravens",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
+      "homeScore": 37,
+      "awayScore": 30,
+      "status": "final",
       "kickoff": "2027-01-01T01:15Z",
       "abs": {
         "home": {
@@ -904,8 +904,8 @@
         }
       },
       "pred": {
-        "pHome": 0.8078,
-        "pAway": 0.1922,
+        "pHome": 0.817,
+        "pAway": 0.183,
         "expHome": 30,
         "expAway": 16
       }
